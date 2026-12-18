@@ -1,4 +1,4 @@
 interface:
-  display_name: "Premiere Pro 音频混音"
+  display_name: "帧奏 · Premiere Pro 音频混音"
   short_description: "在中文版 PR 中平衡对白与配乐、衔接音乐并核验最终音频"
   default_prompt: "用 $premiere-audio 在 Premiere Pro 的序列副本中平衡对白和配乐，衔接音乐，保留关键帧并导出试听。"

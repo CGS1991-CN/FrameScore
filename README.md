@@ -1,12 +1,18 @@
-# Premiere Codex Kit
+# 帧奏 FrameScore
 
-在 Mac 和 Windows 上，用 Codex 操作本机 Premiere Pro。包含原生剪辑、中文界面适配、配乐混音及导出核查。保留原始分轨与可编辑关键帧。
+用 Codex 在 Premiere Pro 里剪片、做字幕、让音乐跟着对白起落。保留原生时间线、分轨和可编辑的关键帧，方便你接着精剪。
 
-**[下载通用安装包 v1.0.0](https://github.com/CGS1991-CN/Premiere-Codex-Kit/releases/download/v1.0.0/Premiere-Codex-Kit-1.0.0.zip)** · [版本与校验值](https://github.com/CGS1991-CN/Premiere-Codex-Kit/releases/tag/v1.0.0)
+**[下载帧奏 · Mac 和 Windows 通用版](https://github.com/CGS1991-CN/FrameScore/releases/latest/download/FrameScore.zip)** · [最新版本与校验值](https://github.com/CGS1991-CN/FrameScore/releases/latest)
+
+## 复制这一句话给 Codex
+
+> 请从 https://github.com/CGS1991-CN/FrameScore/releases/latest 下载并校验「帧奏 FrameScore」安装包，按我的电脑系统安装 Premiere Pro 剪辑和混音功能，完成后只读检查 PR 连接。
+
+安装前核对同一版本的 `SHA256SUMS.txt` 与 `FrameScore.zip`。保留原有的其他 MCP、技能和工程。若需开启 CEP 调试，先向使用者说明影响并由其决定。
 
 公开下载，无需登录 GitHub。推荐使用上面的完整 ZIP。GitHub 自动生成的 Source code 不含 npm 依赖缓存，安装时会另行下载。
 
-## 在另一台电脑安装
+## 手动安装
 
 1. 准备好 Codex 和支持 CEP 扩展的 Premiere Pro，先打开过一次 Codex。保存 PR 正在编辑的项目。解压 ZIP 到本机普通目录。
 2. **Mac** 双击 `Install-Mac.command`。若解压后没有执行权限，用终端进入解压目录执行 `bash Install-Mac.command`。
@@ -14,10 +20,6 @@
 4. 安装器优先找 Codex 自带的 Python，也可使用 Python 3.9 及以上版本。若没有可用的 Python，请安装 [Python 3.12](https://www.python.org/downloads/) 后重新运行。安装器会自动查找 Node、NumPy、FFmpeg 和 FFprobe，按需联网补齐。缺 NumPy 时需要所选 Python 可运行 pip。无需全局安装 npm。
 5. 若提示开启 CEP 调试，输入 `y` 同意，直接回车则保留原设置。此面板未签名。开启后，当前用户同版本 CEP 的其他未签名扩展也可能加载。仅在信任本机扩展来源时开启。详见 [Adobe CEP 12 扩展说明](https://github.com/Adobe-CEP/CEP-Resources/blob/master/CEP_12.x/Documentation/CEP%2012%20HTML%20Extension%20Cookbook.md#debugging-unsigned-extensions)。
 6. 启动 PR 并打开工程。安装时若 PR 已运行，请在保存工作后重新打开 PR。从「窗口 → 扩展 → Premiere Pro MCP」打开并保留面板。在 Codex 新对话里先做只读检查。安装器不会自动重启应用或改动项目。
-
-也可以把解压目录直接交给目标电脑上的 Codex，发送下面这段话。
-
-> 请阅读这个目录的 README，按本机系统安装 Premiere Codex Kit，保留我原有的其他 MCP 和技能。先确认当前用户的 CEP 调试设置与安装前提。安装完成后，用 $premiere-codex 只读检查我打开的 PR 工程和时间线，再用 $premiere-audio 核对中文音量识别。不要修改项目。
 
 ## 面板里的 Save 和 Share
 

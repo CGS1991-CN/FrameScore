@@ -5,7 +5,7 @@ from tools.packages import ROOT,npm_files,require
 
 out=ROOT/'release'
 out.mkdir(exist_ok=True)
-file=out/'Premiere-Codex-Kit-1.0.0.zip'
+file=out/'FrameScore.zip'
 prefix=file.stem+'/'
 tracked=subprocess.check_output(['git','ls-files','-z'],cwd=ROOT).decode().strip('\0').split('\0')
 sources=[]

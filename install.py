@@ -1,4 +1,4 @@
-"""Premiere Codex Kit, per-user installer for macOS and Windows."""
+"""FrameScore, per-user installer for macOS and Windows."""
 import argparse, datetime, json, os, shutil, sys, tempfile, subprocess, wave, math, struct
 from pathlib import Path
 sys.dont_write_bytecode=True
@@ -71,6 +71,7 @@ def deploy(changes, backup, originals):
         raise
 
 def install(args):
+    print('帧奏 FrameScore · Premiere Pro 剪辑与混音',flush=True)
     test=bool(args.test_root)
     require(sys.version_info>=(3,9),'需要 Python 3.9 或更高版本')
     require(test or sys.platform in ('darwin','win32'),'支持 macOS 与 Windows')

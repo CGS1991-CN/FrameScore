@@ -1,1 +1,1 @@
-"""Installer utilities for Premiere Codex Kit."""
+"""Installer utilities for FrameScore."""

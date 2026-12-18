@@ -23,7 +23,7 @@ async function connect() {
  }
  async function close(){child.stdin.end();if(child.exitCode===null){let timer=setTimeout(()=>child.kill(),1200);await once(child,'exit');clearTimeout(timer)}}
  try{
-   const init=await request('initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'premiere-local-check',version:'1.0.0'}});
+   const init=await request('initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'framescore-check',version:'1.0.1'}});
    send({method:'notifications/initialized'});
    const {tools}=await request('tools/list');
    const names=tools.map(t=>t.name);

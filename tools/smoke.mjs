@@ -18,7 +18,7 @@ async function request(id,method,params={}){
  }
 }
 try{
- const server=await request(1,'initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'premiere-kit-check',version:'1.0.0'}})
+ const server=await request(1,'initialize',{protocolVersion:'2025-11-25',capabilities:{},clientInfo:{name:'framescore-check',version:'1.0.1'}})
  send({method:'notifications/initialized'})
  const {tools}=await request(2,'tools/list')
  const names=new Set(tools.map(t=>t.name))
