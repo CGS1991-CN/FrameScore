@@ -1,0 +1,38 @@
+{
+  "node-darwin-arm64": {
+    "url": "https://nodejs.org/dist/v24.22.2/node-v24.22.2-darwin-arm64.tar.gz",
+    "sha256": "aa9549349e47dffaa42dcf95d6e06ade8c4bdafc980979883b88767670df385a"
+  },
+  "node-darwin-x64": {
+    "url": "https://nodejs.org/dist/v24.22.2/node-v24.22.2-darwin-x64.tar.gz",
+    "sha256": "d5e336d588c45be0c37dbd52cc29895593009ca4997a77a1fd02815131ed0e52"
+  },
+  "node-win-arm64": {
+    "url": "https://nodejs.org/dist/v24.22.2/node-v24.22.2-win-arm64.zip",
+    "sha256": "f47968c213105077f64c6510f007632c0ca2574802a0b5067c327c49abe1c468"
+  },
+  "node-win-x64": {
+    "url": "https://nodejs.org/dist/v24.22.2/node-v24.22.2-win-x64.zip",
+    "sha256": "ca1bff5d8ead13c9f2ea404a176db46bd430704d5b5113734049fa365e7799e2"
+  },
+  "ffmpeg-darwin": {
+    "url": "https://files.pythonhosted.org/packages/93/da/acf26c164c837856014a1c7db6d0421cbdc132eae3d5d2ec17ca1200be2d/ffmpeg_binaries-1.1.0-py3-none-macosx_10_15_universal2.whl",
+    "sha256": "a3e5a57dbd29d9739b0f42f8342739966a069b6f0ac48ab72a75d9a0625808a5",
+    "size": 50289865
+  },
+  "ffmpeg-win": {
+    "url": "https://files.pythonhosted.org/packages/00/ba/b3b0bc096cf3662a7a771976145d060e6fdc5d51360d18adfc918ebdd017/ffmpeg_binaries-1.1.0-py3-none-win_amd64.whl",
+    "sha256": "8d5fbaf2d28fcc72e8d2c22628977cf8863641592c9ec15358290490f9195b9e",
+    "size": 91169531
+  },
+  "ffmpeg-darwin-arm64": {
+    "url": "https://registry.npmjs.org/@ffmpeg-installer/darwin-arm64/-/darwin-arm64-4.1.5.tgz",
+    "sha256": "8a4306e64ed3ba3cb5e51093266c8c72f65314bec146c899a50426f21aaa0f44",
+    "size": 15712439
+  },
+  "ffprobe-darwin-arm64": {
+    "url": "https://registry.npmjs.org/@ffprobe-installer/darwin-arm64/-/darwin-arm64-5.0.1.tgz",
+    "sha256": "27069fc32879761968823c3ce5353d3c6573f5df7d83d40b60bc2d878e886d39",
+    "size": 8398999
+  }
+}
