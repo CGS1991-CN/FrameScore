@@ -4,7 +4,7 @@
 
 **[下载通用安装包 v1.0.0](https://github.com/CGS1991-CN/Premiere-Codex-Kit/releases/download/v1.0.0/Premiere-Codex-Kit-1.0.0.zip)** · [版本与校验值](https://github.com/CGS1991-CN/Premiere-Codex-Kit/releases/tag/v1.0.0)
 
-登录有仓库权限的 GitHub 账号后下载。若看到 404，请先确认登录账号。推荐下载上面的完整 ZIP。GitHub 自动生成的 Source code 不含 npm 依赖缓存，安装时会另行下载。
+公开下载，无需登录 GitHub。推荐使用上面的完整 ZIP。GitHub 自动生成的 Source code 不含 npm 依赖缓存，安装时会另行下载。
 
 ## 在另一台电脑安装
 
@@ -18,6 +18,12 @@
 也可以把解压目录直接交给目标电脑上的 Codex，发送下面这段话。
 
 > 请阅读这个目录的 README，按本机系统安装 Premiere Codex Kit，保留我原有的其他 MCP 和技能。先确认当前用户的 CEP 调试设置与安装前提。安装完成后，用 $premiere-codex 只读检查我打开的 PR 工程和时间线，再用 $premiere-audio 核对中文音量识别。不要修改项目。
+
+## 面板里的 Save 和 Share
+
+当 Bridge 显示 Connected、Premiere Pro 显示 Ready，且能从 Codex 读到当前工程时，保持面板开启即可。Shared folder 是本机插件和服务交换命令的目录。安装器已自动配好。改动目录后才需要用 Save 保存设置，并让服务使用相同的路径。此按钮不保存 PR 工程。
+
+Share anonymous usage data 控制插件的匿名使用统计。本套件默认在面板和服务端关闭统计。详见[插件隐私说明](https://github.com/hetpatel-11/Adobe_Premiere_Pro_MCP/blob/main/PRIVACY.md)。分享面板截图前请遮住用户名、工程名和路径。
 
 ## 安装内容
 
