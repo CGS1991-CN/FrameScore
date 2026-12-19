@@ -19,7 +19,7 @@ if not errorlevel 1 (
     set "P=python"
     goto runpython
 )
-echo Python 3.9+ required. Open Codex to prepare its runtime or install Python 3.12 from python.org.
+echo Python 3.9+ required. Install Python 3.12 with pip from python.org, then run this installer again.
 set "rc=1"
 goto finish
 :runlauncher

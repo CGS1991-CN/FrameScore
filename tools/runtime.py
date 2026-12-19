@@ -21,7 +21,9 @@ def tools(home,stage,cache,clean=False):
     dirs=[home/'bin',home/'.local/bin',Path('/opt/homebrew/bin'),Path('/usr/local/bin')]
     if win:
         dirs=[home/'bin',Path(os.environ.get('ProgramFiles','C:/Program Files'))/'nodejs']
-    candidates=[deps/'node/bin',deps/'node',*sorted((home/'.local').glob('node-v*/bin'),reverse=True),*dirs]
+    prior=home/'.local/share/premiere-codex-hetpatel'
+    candidates=[prior/'bin',*sorted((home/'.local').glob('node-v*/bin'),reverse=True),
+                deps/'node/bin',deps/'node',*dirs]
     result={}
     def check(name):
         return ['-e','process.exit(Number(process.versions.node.split(".")[0])>=20?0:1)'] if name=='node' else ['-version']
@@ -46,6 +48,11 @@ def tools(home,stage,cache,clean=False):
     result['python']=sys.executable
     result['packages']=''
     if not usable(sys.executable,['-c','import numpy as n;assert hasattr(n.lib.stride_tricks,"sliding_window_view")']):
+        prev=prior/'packages'
+        check_numpy='import sys;sys.path.insert(0,sys.argv[1]);import numpy as n;assert hasattr(n.lib.stride_tricks,"sliding_window_view")'
+        if not clean and prev.is_dir() and usable(sys.executable,['-c',check_numpy,str(prev)]):
+            result['packages']=str(prev)
+            return result
         target=stage/'packages'
         print('下载独立 NumPy，仅安装到本工具的目录',flush=True)
         run([sys.executable,'-m','pip','--disable-pip-version-check','install','--only-binary=:all:',

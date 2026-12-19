@@ -10,7 +10,7 @@ for py in "$HOME/.cache/codex-runtimes/codex-primary-runtime/dependencies/python
   fi
 done
 if [[ -z "$p" ]]; then
-  echo '需要 Python 3.9 或更高版本。请先打开 Codex 让它准备本机运行环境，或安装 Python 3.12。'
+  echo '需要 Python 3.9 或更高版本。请先安装带 pip 的 Python 3.12，或使用现有的 Codex Python。'
   code=1
 else
   "$p" -X utf8 install.py "$@"
